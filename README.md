@@ -1,4 +1,4 @@
-# Practice Website (Amazon)
+# Practice Website (Amazon's Clone)
 
 I practiced semantic HTML tags and external CSS stylesheet. Its a beginner level practice website layout. I am putting it here for documenting as I learn new things everyday. 
 
